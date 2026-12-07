@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:01:16Z",
+  "updated_at": "2026-12-07T13:37:37Z",
   "changelog": [
     {
       "updated_at": "2026-07-10",
@@ -353,7 +353,7 @@
         "instructionFollowing": 58.5,
         "math": 62.2
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -385,7 +385,7 @@
         "instructionFollowing": 58.5,
         "math": 62.2
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -417,7 +417,7 @@
         "instructionFollowing": 64,
         "math": 65.4
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -527,7 +527,7 @@
         "instructionFollowing": 58.1,
         "math": 59.1
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -591,7 +591,7 @@
         "instructionFollowing": 65.7,
         "math": 64.3
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -843,7 +843,7 @@
         "instructionFollowing": 63.7,
         "math": 59.1
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -921,7 +921,7 @@
         "instructionFollowing": 54.8,
         "math": 58.2
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -953,7 +953,7 @@
         "instructionFollowing": 54.8,
         "math": 58.2
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -985,7 +985,7 @@
         "instructionFollowing": 67,
         "math": 71.8
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1017,7 +1017,7 @@
         "instructionFollowing": 67,
         "math": 71.8
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1113,7 +1113,7 @@
         "instructionFollowing": 57.2,
         "math": 61.5
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1145,7 +1145,7 @@
         "instructionFollowing": 57.2,
         "math": 61.5
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1177,7 +1177,7 @@
         "instructionFollowing": 68.2,
         "math": 73.3
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1209,7 +1209,7 @@
         "instructionFollowing": 68.2,
         "math": 73.3
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1497,7 +1497,7 @@
         "instructionFollowing": 57.9,
         "math": 57.6
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1529,7 +1529,7 @@
         "instructionFollowing": 57.9,
         "math": 57.6
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1561,7 +1561,7 @@
         "instructionFollowing": 61.7,
         "math": 62.6
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1593,7 +1593,7 @@
         "instructionFollowing": 61.7,
         "math": 62.6
       },
-      "_coding_rank_diff": 2,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
