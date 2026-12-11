@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:22:46Z",
+  "updated_at": "2026-12-11T19:42:29Z",
   "changelog": [
     {
       "updated_at": "2026-07-10",
@@ -234,7 +234,7 @@
         "instructionFollowing": 70.8,
         "math": 72.2
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -687,7 +687,7 @@
         "instructionFollowing": 74,
         "math": 74.3
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 0,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
