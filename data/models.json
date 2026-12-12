@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:42:29Z",
+  "updated_at": "2026-12-12T06:02:26Z",
   "changelog": [
     {
       "updated_at": "2026-07-10",
@@ -193,6 +193,12 @@
       "changes": [
         "Price changes: Gemini 4 Argon (Default): $12.1 \u2192 $24.2; Gemini 4 Carbon (Default): $12.1 \u2192 $24.2"
       ]
+    },
+    {
+      "updated_at": "2026-12-12",
+      "changes": [
+        "New models: GPT-6.3 Astra"
+      ]
     }
   ],
   "source_url": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
@@ -228,7 +234,7 @@
         "agentic": 72.1,
         "coding": 77.8,
         "reasoning": 70.9,
-        "multimodalGrounded": 70.1,
+        "multimodalGrounded": 70.2,
         "knowledge": 77,
         "multilingual": null,
         "instructionFollowing": 70.8,
@@ -550,7 +556,7 @@
       "Coding rank": "6",
       "_coding_model": "Claude Sonnet 5.5",
       "_category_scores": {
-        "agentic": 81.7,
+        "agentic": 81.8,
         "coding": 85.9,
         "reasoning": 75,
         "multimodalGrounded": 72.5,
@@ -585,7 +591,7 @@
         "agentic": 66.1,
         "coding": 65.2,
         "reasoning": 69.4,
-        "multimodalGrounded": 65.8,
+        "multimodalGrounded": 65.9,
         "knowledge": 71.6,
         "multilingual": 66.2,
         "instructionFollowing": 65.6,
@@ -713,7 +719,7 @@
         "agentic": 92.3,
         "coding": 92.4,
         "reasoning": 93.9,
-        "multimodalGrounded": 82.9,
+        "multimodalGrounded": 83,
         "knowledge": 88.4,
         "multilingual": null,
         "instructionFollowing": 87.5,
@@ -1107,7 +1113,7 @@
         "agentic": 63.5,
         "coding": 62.5,
         "reasoning": 56.7,
-        "multimodalGrounded": 64.6,
+        "multimodalGrounded": 64.7,
         "knowledge": 62.9,
         "multilingual": 58.7,
         "instructionFollowing": 57.2,
@@ -1139,7 +1145,7 @@
         "agentic": 63.5,
         "coding": 62.5,
         "reasoning": 56.7,
-        "multimodalGrounded": 64.6,
+        "multimodalGrounded": 64.7,
         "knowledge": 62.9,
         "multilingual": 58.7,
         "instructionFollowing": 57.2,
@@ -1472,6 +1478,52 @@
         "Cache write": 0.0,
         "Output": 0.0,
         "Total price": 0.0
+      }
+    },
+    {
+      "Provider": "OpenAI",
+      "Model": "GPT-6.3 Astra",
+      "Category": "Powerful",
+      "Tier": "Default",
+      "Threshold (input tokens)": "\u2264 272K",
+      "Input": "$8.00",
+      "Cached input": "$0.40",
+      "Cache write": "$10.00",
+      "Output": "$40.00",
+      "Total price": "$58.4",
+      "Coding rank": "",
+      "_coding_model": "",
+      "_category_scores": {},
+      "_coding_rank_diff": "",
+      "_price_diffs": {
+        "Input": "",
+        "Cached input": "",
+        "Cache write": "",
+        "Output": "",
+        "Total price": ""
+      }
+    },
+    {
+      "Provider": "OpenAI",
+      "Model": "GPT-6.3 Astra",
+      "Category": "Powerful",
+      "Tier": "Long context",
+      "Threshold (input tokens)": "> 272K",
+      "Input": "$16.00",
+      "Cached input": "$0.80",
+      "Cache write": "$20.00",
+      "Output": "$60.00",
+      "Total price": "$96.8",
+      "Coding rank": "",
+      "_coding_model": "",
+      "_category_scores": {},
+      "_coding_rank_diff": "",
+      "_price_diffs": {
+        "Input": "",
+        "Cached input": "",
+        "Cache write": "",
+        "Output": "",
+        "Total price": ""
       }
     },
     {
