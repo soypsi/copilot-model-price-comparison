@@ -5,7 +5,14 @@
     <link>https://soypsi.github.io/copilot-model-price-comparison</link>
     <atom:link href="https://soypsi.github.io/copilot-model-price-comparison/important-changes.xml" rel="self" type="application/rss+xml" />
     <description>Daily important changes to Copilot model pricing and coding rankings.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Important changes - 2026-12-15</title>
+      <link>https://soypsi.github.io/copilot-model-price-comparison/#changelog</link>
+      <guid isPermaLink="false">https://soypsi.github.io/copilot-model-price-comparison/#changelog-2026-12-15-0</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>New models: Kimi K3.1 Pro Removed models: Claude Fable 5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6</description>
+    </item>
     <item>
       <title>Important changes - 2026-12-12</title>
       <link>https://soypsi.github.io/copilot-model-price-comparison/#changelog</link>
