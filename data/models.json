@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:19:01Z",
+  "updated_at": "2026-12-20T09:28:10Z",
   "changelog": [
     {
       "updated_at": "2026-07-10",
@@ -246,7 +246,7 @@
       "_coding_model": "Claude Fable 5.1",
       "_category_scores": {
         "agentic": 80.5,
-        "coding": 81.1,
+        "coding": 80.8,
         "reasoning": 74.9,
         "multimodalGrounded": 76,
         "knowledge": 77.3,
@@ -278,11 +278,11 @@
       "_coding_model": "Claude Fable 5.2",
       "_category_scores": {
         "agentic": 92.8,
-        "coding": 92.4,
+        "coding": 92.2,
         "reasoning": 93.7,
         "multimodalGrounded": 87.4,
         "knowledge": 92.1,
-        "multilingual": 87.8,
+        "multilingual": 87.7,
         "instructionFollowing": 87.6,
         "math": 87.2
       },
@@ -329,19 +329,19 @@
       "Cache write": "$0.125",
       "Output": "$0.50",
       "Total price": "$0.735",
-      "Coding rank": "38",
+      "Coding rank": "40",
       "_coding_model": "Claude Haiku 5.5",
       "_category_scores": {
         "agentic": 68.4,
-        "coding": 66.9,
+        "coding": 66.7,
         "reasoning": 62.6,
-        "multimodalGrounded": 64.9,
+        "multimodalGrounded": 64.8,
         "knowledge": 50.3,
         "multilingual": 56,
         "instructionFollowing": 58.1,
         "math": 62
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 2,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -361,19 +361,19 @@
       "Cache write": "$0.625",
       "Output": "$2.50",
       "Total price": "$3.675",
-      "Coding rank": "38",
+      "Coding rank": "40",
       "_coding_model": "Claude Haiku 5.5",
       "_category_scores": {
         "agentic": 68.4,
-        "coding": 66.9,
+        "coding": 66.7,
         "reasoning": 62.6,
-        "multimodalGrounded": 64.9,
+        "multimodalGrounded": 64.8,
         "knowledge": 50.3,
         "multilingual": 56,
         "instructionFollowing": 58.1,
         "math": 62
       },
-      "_coding_rank_diff": 1,
+      "_coding_rank_diff": 2,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -393,19 +393,19 @@
       "Cache write": "$6.25",
       "Output": "$25.00",
       "Total price": "$36.75",
-      "Coding rank": "32",
+      "Coding rank": "33",
       "_coding_model": "Claude Opus 4.8",
       "_category_scores": {
-        "agentic": 65.6,
-        "coding": 69,
+        "agentic": 65.7,
+        "coding": 68.9,
         "reasoning": 66.3,
-        "multimodalGrounded": 60.5,
+        "multimodalGrounded": 60.4,
         "knowledge": 60.3,
         "multilingual": 64.5,
         "instructionFollowing": 63.9,
         "math": 65.3
       },
-      "_coding_rank_diff": 0,
+      "_coding_rank_diff": 1,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -428,13 +428,13 @@
       "Coding rank": "6",
       "_coding_model": "Claude Opus 5.5",
       "_category_scores": {
-        "agentic": 87,
-        "coding": 87.6,
+        "agentic": 87.1,
+        "coding": 87.7,
         "reasoning": 80.7,
         "multimodalGrounded": 80.7,
         "knowledge": 71.8,
         "multilingual": 74.7,
-        "instructionFollowing": 76,
+        "instructionFollowing": 76.1,
         "math": 77.4
       },
       "_coding_rank_diff": 0,
@@ -529,14 +529,14 @@
       "Coding rank": "7",
       "_coding_model": "Claude Sonnet 5.5",
       "_category_scores": {
-        "agentic": 81.2,
-        "coding": 86,
+        "agentic": 81.4,
+        "coding": 86.1,
         "reasoning": 75,
-        "multimodalGrounded": 72.5,
+        "multimodalGrounded": 72.4,
         "knowledge": 63.1,
         "multilingual": 69.8,
         "instructionFollowing": 69.7,
-        "math": 74.1
+        "math": 74.2
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -561,14 +561,14 @@
       "Coding rank": "4",
       "_coding_model": "Gemini 4 Carbon",
       "_category_scores": {
-        "agentic": 88.7,
-        "coding": 91.8,
-        "reasoning": 88.9,
-        "multimodalGrounded": 86.2,
-        "knowledge": 83.6,
+        "agentic": 88.8,
+        "coding": 92.2,
+        "reasoning": 89.1,
+        "multimodalGrounded": 86.3,
+        "knowledge": 83.7,
         "multilingual": null,
-        "instructionFollowing": 82.9,
-        "math": 80.6
+        "instructionFollowing": 83.2,
+        "math": 80.8
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -590,19 +590,19 @@
       "Cache write": "",
       "Output": "$7.50",
       "Total price": "$9.075",
-      "Coding rank": "19",
+      "Coding rank": "21",
       "_coding_model": "Gemini 4 Hydrogen",
       "_category_scores": {
-        "agentic": 81.7,
-        "coding": 77.9,
+        "agentic": 81.8,
+        "coding": 76.6,
         "reasoning": 77.4,
-        "multimodalGrounded": 73.1,
+        "multimodalGrounded": 72.9,
         "knowledge": 77.6,
         "multilingual": null,
-        "instructionFollowing": 74,
+        "instructionFollowing": 73.9,
         "math": 74.3
       },
-      "_coding_rank_diff": 0,
+      "_coding_rank_diff": 2,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -625,14 +625,14 @@
       "Coding rank": "2",
       "_coding_model": "Gemini 4 Neon",
       "_category_scores": {
-        "agentic": 92.3,
-        "coding": 92.4,
-        "reasoning": 93.8,
-        "multimodalGrounded": 82.8,
-        "knowledge": 88.5,
+        "agentic": 92.4,
+        "coding": 92.7,
+        "reasoning": 93.9,
+        "multimodalGrounded": 82.7,
+        "knowledge": 88.6,
         "multilingual": null,
-        "instructionFollowing": 87.5,
-        "math": 84.9
+        "instructionFollowing": 87.7,
+        "math": 85.1
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -654,16 +654,25 @@
       "Cache write": "",
       "Output": "$7.50",
       "Total price": "$9.075",
-      "Coding rank": "",
-      "_coding_model": "",
-      "_category_scores": {},
+      "Coding rank": "15",
+      "_coding_model": "Gemini Helium",
+      "_category_scores": {
+        "agentic": 86.2,
+        "coding": 80.2,
+        "reasoning": null,
+        "multimodalGrounded": 80,
+        "knowledge": 80.5,
+        "multilingual": null,
+        "instructionFollowing": null,
+        "math": null
+      },
       "_coding_rank_diff": "",
       "_price_diffs": {
-        "Input": "",
-        "Cached input": "",
+        "Input": 0.0,
+        "Cached input": 0.0,
         "Cache write": "",
-        "Output": "",
-        "Total price": ""
+        "Output": 0.0,
+        "Total price": 0.0
       }
     },
     {
@@ -746,10 +755,10 @@
       "Cache write": "",
       "Output": "$10.00",
       "Total price": "$12.2",
-      "Coding rank": "24",
+      "Coding rank": "26",
       "_coding_model": "Kimi K3.1 Pro",
       "_category_scores": {
-        "agentic": 71.9,
+        "agentic": 72,
         "coding": 74.7,
         "reasoning": 66.2,
         "multimodalGrounded": 70.8,
@@ -758,7 +767,7 @@
         "instructionFollowing": 64.4,
         "math": null
       },
-      "_coding_rank_diff": 0,
+      "_coding_rank_diff": 2,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -870,11 +879,11 @@
       "Cache write": "$5.00",
       "Output": "$20.00",
       "Total price": "$29.4",
-      "Coding rank": "23",
+      "Coding rank": "24",
       "_coding_model": "GPT-5.6 Sol",
       "_category_scores": {
         "agentic": 72.9,
-        "coding": 74.9,
+        "coding": 74.7,
         "reasoning": 73.1,
         "multimodalGrounded": 70.9,
         "knowledge": 72.1,
@@ -882,7 +891,7 @@
         "instructionFollowing": 67.2,
         "math": 72
       },
-      "_coding_rank_diff": 0,
+      "_coding_rank_diff": 1,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -902,11 +911,11 @@
       "Cache write": "$10.00",
       "Output": "$30.00",
       "Total price": "$48.8",
-      "Coding rank": "23",
+      "Coding rank": "24",
       "_coding_model": "GPT-5.6 Sol",
       "_category_scores": {
         "agentic": 72.9,
-        "coding": 74.9,
+        "coding": 74.7,
         "reasoning": 73.1,
         "multimodalGrounded": 70.9,
         "knowledge": 72.1,
@@ -914,7 +923,7 @@
         "instructionFollowing": 67.2,
         "math": 72
       },
-      "_coding_rank_diff": 0,
+      "_coding_rank_diff": 1,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -937,12 +946,12 @@
       "Coding rank": "9",
       "_coding_model": "GPT-6 Astra",
       "_category_scores": {
-        "agentic": 86.8,
-        "coding": 82.5,
+        "agentic": 86.9,
+        "coding": 82.4,
         "reasoning": 87.7,
         "multimodalGrounded": 80.2,
         "knowledge": 80.2,
-        "multilingual": 74.3,
+        "multilingual": 74.4,
         "instructionFollowing": 78.8,
         "math": 79.7
       },
@@ -969,12 +978,12 @@
       "Coding rank": "9",
       "_coding_model": "GPT-6 Astra",
       "_category_scores": {
-        "agentic": 86.8,
-        "coding": 82.5,
+        "agentic": 86.9,
+        "coding": 82.4,
         "reasoning": 87.7,
         "multimodalGrounded": 80.2,
         "knowledge": 80.2,
-        "multilingual": 74.3,
+        "multilingual": 74.4,
         "instructionFollowing": 78.8,
         "math": 79.7
       },
@@ -1002,13 +1011,13 @@
       "_coding_model": "GPT-6 Luna",
       "_category_scores": {
         "agentic": 63.2,
-        "coding": 62.5,
+        "coding": 62.3,
         "reasoning": 56.7,
-        "multimodalGrounded": 64.3,
+        "multimodalGrounded": 64.2,
         "knowledge": 62.9,
-        "multilingual": 58.7,
-        "instructionFollowing": 57.2,
-        "math": 61.5
+        "multilingual": 58.6,
+        "instructionFollowing": 57.1,
+        "math": 61.4
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -1034,13 +1043,13 @@
       "_coding_model": "GPT-6 Luna",
       "_category_scores": {
         "agentic": 63.2,
-        "coding": 62.5,
+        "coding": 62.3,
         "reasoning": 56.7,
-        "multimodalGrounded": 64.3,
+        "multimodalGrounded": 64.2,
         "knowledge": 62.9,
-        "multilingual": 58.7,
-        "instructionFollowing": 57.2,
-        "math": 61.5
+        "multilingual": 58.6,
+        "instructionFollowing": 57.1,
+        "math": 61.4
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -1062,11 +1071,11 @@
       "Cache write": "$2.50",
       "Output": "$10.00",
       "Total price": "$14.7",
-      "Coding rank": "22",
+      "Coding rank": "23",
       "_coding_model": "GPT-6 Sol",
       "_category_scores": {
-        "agentic": 76.3,
-        "coding": 75.2,
+        "agentic": 76.4,
+        "coding": 74.9,
         "reasoning": 73.3,
         "multimodalGrounded": 72.8,
         "knowledge": 72.3,
@@ -1074,7 +1083,7 @@
         "instructionFollowing": 68.3,
         "math": 73.4
       },
-      "_coding_rank_diff": 0,
+      "_coding_rank_diff": 1,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1094,11 +1103,11 @@
       "Cache write": "$5.00",
       "Output": "$15.00",
       "Total price": "$24.4",
-      "Coding rank": "22",
+      "Coding rank": "23",
       "_coding_model": "GPT-6 Sol",
       "_category_scores": {
-        "agentic": 76.3,
-        "coding": 75.2,
+        "agentic": 76.4,
+        "coding": 74.9,
         "reasoning": 73.3,
         "multimodalGrounded": 72.8,
         "knowledge": 72.3,
@@ -1106,7 +1115,7 @@
         "instructionFollowing": 68.3,
         "math": 73.4
       },
-      "_coding_rank_diff": 0,
+      "_coding_rank_diff": 1,
       "_price_diffs": {
         "Input": 0.0,
         "Cached input": 0.0,
@@ -1129,12 +1138,12 @@
       "Coding rank": "13",
       "_coding_model": "GPT-6.1 Sol",
       "_category_scores": {
-        "agentic": 83.9,
-        "coding": 80.9,
+        "agentic": 84,
+        "coding": 80.8,
         "reasoning": 82.7,
         "multimodalGrounded": 77.2,
         "knowledge": 78.8,
-        "multilingual": 71.8,
+        "multilingual": 71.9,
         "instructionFollowing": 74.1,
         "math": 78.3
       },
@@ -1161,12 +1170,12 @@
       "Coding rank": "13",
       "_coding_model": "GPT-6.1 Sol",
       "_category_scores": {
-        "agentic": 83.9,
-        "coding": 80.9,
+        "agentic": 84,
+        "coding": 80.8,
         "reasoning": 82.7,
         "multimodalGrounded": 77.2,
         "knowledge": 78.8,
-        "multilingual": 71.8,
+        "multilingual": 71.9,
         "instructionFollowing": 74.1,
         "math": 78.3
       },
@@ -1193,13 +1202,13 @@
       "Coding rank": "14",
       "_coding_model": "GPT-6.1 Terra",
       "_category_scores": {
-        "agentic": 83.2,
+        "agentic": 83.3,
         "coding": 80.6,
         "reasoning": 80,
-        "multimodalGrounded": 73.2,
+        "multimodalGrounded": 73.1,
         "knowledge": 75.9,
         "multilingual": null,
-        "instructionFollowing": 73.3,
+        "instructionFollowing": 73.4,
         "math": 76.4
       },
       "_coding_rank_diff": 0,
@@ -1225,13 +1234,13 @@
       "Coding rank": "14",
       "_coding_model": "GPT-6.1 Terra",
       "_category_scores": {
-        "agentic": 83.2,
+        "agentic": 83.3,
         "coding": 80.6,
         "reasoning": 80,
-        "multimodalGrounded": 73.2,
+        "multimodalGrounded": 73.1,
         "knowledge": 75.9,
         "multilingual": null,
-        "instructionFollowing": 73.3,
+        "instructionFollowing": 73.4,
         "math": 76.4
       },
       "_coding_rank_diff": 0,
@@ -1258,13 +1267,13 @@
       "_coding_model": "GPT-6.2 Astra",
       "_category_scores": {
         "agentic": 93,
-        "coding": 90.3,
+        "coding": 89.2,
         "reasoning": 92.6,
         "multimodalGrounded": 91.1,
         "knowledge": 85.5,
         "multilingual": null,
-        "instructionFollowing": 83,
-        "math": 83.2
+        "instructionFollowing": 82.7,
+        "math": 83
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -1290,13 +1299,13 @@
       "_coding_model": "GPT-6.2 Astra",
       "_category_scores": {
         "agentic": 93,
-        "coding": 90.3,
+        "coding": 89.2,
         "reasoning": 92.6,
         "multimodalGrounded": 91.1,
         "knowledge": 85.5,
         "multilingual": null,
-        "instructionFollowing": 83,
-        "math": 83.2
+        "instructionFollowing": 82.7,
+        "math": 83
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -1321,14 +1330,14 @@
       "Coding rank": "10",
       "_coding_model": "GPT-6.2 Sol",
       "_category_scores": {
-        "agentic": 87,
-        "coding": 82.5,
+        "agentic": 87.1,
+        "coding": 81.9,
         "reasoning": 88.9,
         "multimodalGrounded": 86.3,
-        "knowledge": 83,
+        "knowledge": 83.1,
         "multilingual": null,
-        "instructionFollowing": 76.7,
-        "math": 79.5
+        "instructionFollowing": 76.6,
+        "math": 79.4
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -1353,14 +1362,14 @@
       "Coding rank": "10",
       "_coding_model": "GPT-6.2 Sol",
       "_category_scores": {
-        "agentic": 87,
-        "coding": 82.5,
+        "agentic": 87.1,
+        "coding": 81.9,
         "reasoning": 88.9,
         "multimodalGrounded": 86.3,
-        "knowledge": 83,
+        "knowledge": 83.1,
         "multilingual": null,
-        "instructionFollowing": 76.7,
-        "math": 79.5
+        "instructionFollowing": 76.6,
+        "math": 79.4
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -1385,14 +1394,14 @@
       "Coding rank": "1",
       "_coding_model": "GPT-6.3 Astra",
       "_category_scores": {
-        "agentic": 94.7,
-        "coding": 96.1,
-        "reasoning": 94.6,
-        "multimodalGrounded": 91.5,
-        "knowledge": 87.8,
+        "agentic": 95,
+        "coding": 96.3,
+        "reasoning": 94.8,
+        "multimodalGrounded": 91.6,
+        "knowledge": 88.1,
         "multilingual": null,
-        "instructionFollowing": 89.2,
-        "math": 89.3
+        "instructionFollowing": 89.6,
+        "math": 89.7
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
@@ -1417,14 +1426,14 @@
       "Coding rank": "1",
       "_coding_model": "GPT-6.3 Astra",
       "_category_scores": {
-        "agentic": 94.7,
-        "coding": 96.1,
-        "reasoning": 94.6,
-        "multimodalGrounded": 91.5,
-        "knowledge": 87.8,
+        "agentic": 95,
+        "coding": 96.3,
+        "reasoning": 94.8,
+        "multimodalGrounded": 91.6,
+        "knowledge": 88.1,
         "multilingual": null,
-        "instructionFollowing": 89.2,
-        "math": 89.3
+        "instructionFollowing": 89.6,
+        "math": 89.7
       },
       "_coding_rank_diff": 0,
       "_price_diffs": {
